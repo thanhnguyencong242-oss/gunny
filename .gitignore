@@ -1,0 +1,15 @@
+# Local builds and private runtime data
+bin/
+obj/
+.vs/
+.env
+.env.*
+*.user
+*.log
+*.bak
+*.mdf
+*.ldf
+*.dll
+*.exe
+*.swf
+test-*.jsonl

@@ -1,0 +1,16 @@
+{"run":"sample","group":"warm","hz":10000,"ticks":9007199254740993,"name":"T0","status":"ok","pid":17248,"tid":16}
+{"run":"sample","group":"warm","hz":10000,"ticks":9007199254741993,"name":"T2","status":"ok","pid":17248,"tid":16}
+{"run":"sample","group":"warm","hz":10000,"ticks":9007199254742993,"name":"T1","status":"ok","pid":17248,"tid":16}
+{"run":"sample","group":"warm","hz":10000,"ticks":9007199254743993,"name":"T3","status":"ok","pid":17248,"tid":16}
+{"run":"sample","group":"warm","hz":10000,"ticks":9007199254777993,"name":"T4","status":"ok","pid":17248,"tid":16}
+{"run":"sample","group":"warm","hz":10000,"ticks":9007199254778993,"name":"T5","status":"ok","pid":17248,"tid":16}
+{"run":"sample","group":"warm","hz":10000,"ticks":9007199254779993,"name":"Template","status":"ok","pid":17248,"tid":16}
+{"run":"sample","group":"warm","hz":10000,"ticks":9007199254790993,"name":"T6","status":"ok","pid":17248,"tid":16}
+{"run":"sample","group":"warm","hz":10000,"ticks":9007199254791493,"name":"Tready","status":"ok","pid":17248,"tid":16}
+{"run":"sample","group":"warm","hz":10000,"ticks":9007199254791993,"name":"end","status":"ok","pid":17248,"tid":16}
+{"run":"sample","group":"warm","ticks":9007199254740993,"hz":10000,"name":"enter","status":"ok","id":"A","parent":"-","pid":123,"tid":77,"module":"Demo.dll","method":"Test.A","mvid":"12345678-abcd-4321-9876-000000000000","offset":"01F8","cpuTicks":null,"allocBytes":null,"rows":null,"connections":null}
+{"run":"sample","group":"warm","ticks":9007199254770993,"hz":10000,"name":"leave","status":"ok","id":"A","parent":"-","pid":123,"tid":77,"module":"Demo.dll","method":"Test.A","mvid":"12345678-abcd-4321-9876-000000000000","offset":"01F8","cpuTicks":null,"allocBytes":null,"rows":null,"connections":null}
+{"run":"sample","group":"warm","ticks":9007199254741993,"hz":10000,"name":"enter","status":"ok","id":"B","parent":"A","pid":123,"tid":77,"module":"Demo.dll","method":"Test.B","mvid":"12345678-abcd-4321-9876-000000000000","offset":"01F8","cpuTicks":null,"allocBytes":null,"rows":null,"connections":null}
+{"run":"sample","group":"warm","ticks":9007199254760993,"hz":10000,"name":"leave","status":"ok","id":"B","parent":"A","pid":123,"tid":77,"module":"Demo.dll","method":"Test.B","mvid":"12345678-abcd-4321-9876-000000000000","offset":"01F8","cpuTicks":null,"allocBytes":null,"rows":null,"connections":null}
+{"run":"sample","group":"warm","ticks":9007199254755993,"hz":10000,"name":"enter","status":"ok","id":"C","parent":"A","pid":123,"tid":77,"module":"Demo.dll","method":"Test.C","mvid":"12345678-abcd-4321-9876-000000000000","offset":"01F8","cpuTicks":null,"allocBytes":null,"rows":null,"connections":null}
+{"run":"sample","group":"warm","ticks":9007199254765993,"hz":10000,"name":"leave","status":"ok","id":"C","parent":"A","pid":123,"tid":77,"module":"Demo.dll","method":"Test.C","mvid":"12345678-abcd-4321-9876-000000000000","offset":"01F8","cpuTicks":null,"allocBytes":null,"rows":null,"connections":null}
