@@ -48,4 +48,10 @@ Dữ liệu game dùng trong lần đo nội bộ không được phân phối t
 
 ## Phạm vi phân phối
 
-Kho chỉ chứa mã công cụ hỗ trợ và tài liệu được viết trong phiên làm việc. Không kèm DLL/SWF, tài nguyên game, bản sao SQL, dữ liệu người chơi hoặc thông tin đăng nhập. Kho chưa kèm giấy phép sử dụng mã; trạng thái công khai không tự cấp giấy phép cho tài nguyên bên thứ ba.
+Kho chỉ chứa mã công cụ hỗ trợ và tài liệu được viết trong phiên làm việc. Không kèm DLL/SWF, tài nguyên game, bản sao SQL, dữ liệu người chơi hoặc thông tin đăng nhập.
+
+## Giấy phép
+
+Mã công cụ hỗ trợ và tài liệu do chủ kho cung cấp trong kho này được phát hành theo [giấy phép MIT](LICENSE), bản quyền © 2026 Chu Gia Bảo. Bạn có thể sử dụng, sửa đổi và phân phối, kể cả cho mục đích thương mại, khi giữ lại thông báo bản quyền và giấy phép. Phần mềm được cung cấp nguyên trạng, không có bảo đảm.
+
+Giấy phép này chỉ áp dụng cho phần mã và tài liệu mà chủ kho có quyền cấp phép. Không cấp quyền đối với game Gunny, DLL/SWF, hình ảnh, âm thanh, dữ liệu hay tài nguyên thuộc bên thứ ba. Nếu bổ sung thành phần bên thứ ba, phải giữ giấy phép và thông báo bản quyền tương ứng của thành phần đó.
